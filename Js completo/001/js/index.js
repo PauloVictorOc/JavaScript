@@ -1,3 +1,66 @@
+
+function diaDaSemana() {
+    let dia = new Date().getDay();
+
+    console.log(dia);
+    
+    switch (dia) {
+        case 0:
+            document.getElementById("txt").innerHTML = "Domingo";
+            break;
+        case 1:
+            document.getElementById("txt").innerHTML = "Segunda-feira";
+            break;
+        case 2:
+            document.getElementById("txt").innerHTML = "Terça-feira";
+            break;
+        case 3:
+            document.getElementById("txt").innerHTML = "Quarta-feira";
+            break;
+        case 4:
+            document.getElementById("txt").innerHTML = "Quinta-feira";
+            break;
+        case 5:
+            document.getElementById("txt").innerHTML = "Sexta-feira";
+            break;
+        case 6:
+            document.getElementById("txt").innerHTML = "Sábado";
+            break;
+        default:
+            document.getElementById("txt").innerHTML = "Dia inválido";
+    }
+}
+/*
+function verificacor() {
+    let cor = document.getElementById("cor").value;
+    cor = cor.toLowerCase();
+    switch (cor) {
+        case "vermelho":
+            document.body.style.backgroundColor = "red";
+            break;
+        case "azul":
+            document.body.style.backgroundColor = "blue";
+            break;
+        case "verde":
+            document.body.style.backgroundColor = "green";
+            break;
+        default:
+            document.body.style.backgroundColor = "white";
+    }
+}
+/*
+switch (expressao){
+    case a:
+        //o que acontece
+        break;
+    case b:
+        //o que acontece
+        break;
+    default:
+        //valor padrão sem escolha
+}
+
+/*
 function verificar() {
     let nome = document.getElementById("nome").value;
     if (nome == "" || nome == null) {

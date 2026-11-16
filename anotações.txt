@@ -82,3 +82,6 @@ ARRAYS:
 unshift -> adiciona um item a primeira posição(0)
 .push -> adiciona no final da lista mais um item especifico
 .splice -> adiciona mais um item em uma posição especifica, também substitui.
+
+
+SWITCH - É usado para realizar diferentes ações com base em diferentes condições no mmesmo bloco de verificação. Caso a condição não seja compatível não será executada e valor padrão será adicionado.
