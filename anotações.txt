@@ -85,3 +85,5 @@ unshift -> adiciona um item a primeira posição(0)
 
 
 SWITCH - É usado para realizar diferentes ações com base em diferentes condições no mmesmo bloco de verificação. Caso a condição não seja compatível não será executada e valor padrão será adicionado.
+
+LAÇOS DE REPETIÇÂO - 

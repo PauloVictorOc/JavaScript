@@ -1,4 +1,6 @@
 
+
+/*
 function diaDaSemana() {
     let dia = new Date().getDay();
 
