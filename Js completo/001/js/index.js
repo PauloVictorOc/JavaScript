@@ -1,6 +1,26 @@
 
+//LAÇOS DE REPETIÇÃO
+
+const carros = ["Kombi", "prisma", "gol", "uno", "celta", "palio", "fusca"];
+    var tamanho = carros.length;
+    for (let i = 0; i < tamanho; i++) {
+        document.getElementById("txt").innerHTML += carros[i] + " - ";
+    }
 
 /*
+var ano = new Date().getFullYear();
+for (let i = ano; i >= 1900; i--) {
+    document.getElementById("ano").innerHTML += "<option value='"+i+"'>"+i+"</option>";
+}
+
+
+/*
+for (let i=0; i<10001; i++) {
+    document.getElementById("txt").innerHTML += i + ", ";
+}
+
+/*
+//SWITCH CASE
 function diaDaSemana() {
     let dia = new Date().getDay();
 
